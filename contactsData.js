@@ -6,5 +6,5 @@ export const contactsArr = [
     { name: 'Bishal Paudel', email: 'paudelbishownath@gmail.com', phone: '+977-9805173917' },
     { name: 'Jane Smith', email: 'jane.smith@yahoo.com', phone: '212-555-2394' },
     { name: 'Chun Hei Park', email: 'chunhei.park@naver.com', phone: '+82-10-8243-6510' },
-    { name: 'Rina Nakamura', email: 'rina.nakamura@jp.com', phone: '+81-90-2746-3951' },
+    { name: 'Rina Nakamura', email: 'rina.nakamura@jp.com', phone: '+81-90-2746-3951' }
 ]
